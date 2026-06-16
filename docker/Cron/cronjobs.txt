@@ -1,0 +1,4 @@
+# Örnek cron tanımı. Kendi projen için uyarlayıp kullan.
+# Format: <zamanlama> <kullanıcı> <komut>
+# Laravel scheduler örneği (her dakika):
+# * * * * * root php /var/www/html/<proje>/artisan schedule:run >> /dev/null 2>&1

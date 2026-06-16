@@ -1,0 +1,36 @@
+.DS_Store
+node_modules
+/dist
+
+# env
+.env
+docker/.env
+.env.local
+.env.*.local
+
+# Log files
+*-debug.log*
+
+# Editor
+.idea
+.vscode
+*.suo
+*.sw?
+
+# --- Projeler: kullanıcı kendi projelerini buraya koyar, repoya girmez ---
+projects/*
+!projects/.gitkeep
+
+# --- Veritabanı / cache data volume'leri (ilk 'up'ta oluşur, asla commit edilmez) ---
+# Not: docker/postgres-build/ build context'tir, ignore EDİLMEZ.
+docker/mysql/
+docker/mysql8_1/
+docker/mysql9_7/
+docker/postgres/
+docker/redis/
+docker/p3x-redis-ui-settings/
+
+# --- Secret / sertifika / private key ---
+*.pem
+*.key
+*.crt
