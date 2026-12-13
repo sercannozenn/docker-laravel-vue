@@ -166,6 +166,7 @@ services:
       - 1.1.1.1
     networks:
       - backend
+    restart: unless-stopped
 
   nginx:
     image: nginx:1.25-alpine
